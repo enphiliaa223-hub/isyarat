@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <!-- Kebijakan yang sama dengan header dari server.mjs; connect-src 'self'
+         memblokir log penggunaan bawaan MediaPipe ke odml.pa.googleapis.com. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Isyarat — Belajar &amp; latih BISINDO secara luring</title>
+    <meta
+      name="description"
+      content="Isyarat adalah studio belajar dan latihan BISINDO yang berjalan luring di browser: 26 huruf, mode eja, kuis berjarak, dan studio kamera dengan template gerakanmu sendiri."
+    />
+    <meta name="theme-color" content="#262363" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" type="image/svg+xml" href="/src/img/favicon.svg" />
+    <link rel="preload" href="/src/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/src/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/src/styles/app.css" />
+    <script type="module" src="/src/js/app.js"></script>
+  </head>
+  <body>
+    <a class="lewati" href="#konten">Lewati ke konten</a>
+    <header id="kepala" class="kepala"></header>
+    <main id="konten" class="konten" tabindex="-1">
+      <div id="app" class="app" aria-live="off">
+        <div class="memuat-halaman">
+          <span class="tangan-memuat" aria-hidden="true"></span>
+          <p>Menyiapkan Isyarat…</p>
+        </div>
+      </div>
+    </main>
+    <footer class="kaki">
+      <div class="kaki-dalam">
+        <p><strong>Isyarat</strong> · Studio belajar BISINDO luring · v0.1.0</p>
+        <p>Dibuat untuk belajar dengan hormat. Data belajarmu tinggal di perangkat ini.</p>
+      </div>
+    </footer>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <noscript>
+      <div class="noscript">Isyarat membutuhkan JavaScript untuk menampilkan pelajaran dan kuis. Aktifkan JavaScript, lalu muat ulang halaman.</div>
+    </noscript>
+  </body>
+</html>

@@ -1,0 +1,18 @@
+# Dependensi (proyek ini sengaja tanpa dependensi npm)
+node_modules/
+
+# Keluaran uji & cakupan
+coverage/
+*.lcov
+test-out.txt
+*.tmp
+
+# Cadangan lokal & berkas pribadi
+isyarat-cadangan-*.json
+*.log
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

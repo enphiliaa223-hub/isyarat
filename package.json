@@ -1,0 +1,32 @@
+{
+  "name": "isyarat",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Isyarat — studio belajar dan latihan BISINDO luring yang berjalan di browser tanpa dependensi dan tanpa build.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Muhammad Reinaldi",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node --watch server.mjs",
+    "test": "node --test",
+    "coverage": "node --test --experimental-test-coverage",
+    "check": "node scripts/check.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/enphiliaa223-hub/isyarat.git"
+  },
+  "keywords": [
+    "bisindo",
+    "bahasa-isyarat",
+    "indonesia",
+    "belajar",
+    "offline",
+    "mediapipe",
+    "static-site"
+  ]
+}

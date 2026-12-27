@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Isyarat — studio belajar dan latih BISINDO luring">
+  <defs>
+    <linearGradient id="latar" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b1847"/>
+      <stop offset="0.55" stop-color="#27236b"/>
+      <stop offset="1" stop-color="#332d86"/>
+    </linearGradient>
+    <radialGradient id="pijarKoral" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff6b4a" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ff6b4a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pijarTeal" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2fb8a0" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#2fb8a0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pijarKuning" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f2c14e" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#f2c14e" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="titik" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#ffffff" fill-opacity="0.09"/>
+    </pattern>
+    <style>
+      .t-lengan { fill: #3a36c9; stroke: #24205f; stroke-width: 4; }
+      .t-palm { fill: #f6bd93; stroke: #b96a45; stroke-width: 4; }
+      .t-outline { fill: none; stroke: #b96a45; stroke-linecap: round; stroke-linejoin: round; }
+      .t-kulit { fill: none; stroke: #f6bd93; stroke-linecap: round; stroke-linejoin: round; }
+      .t-garis { fill: none; stroke: #b96a45; stroke-width: 3.5; stroke-linecap: round; }
+      .t-gerak { fill: none; stroke: #ff6b4a; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+      .t-putus { stroke-dasharray: 9 11; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#latar)"/>
+  <rect width="1200" height="630" fill="url(#titik)"/>
+  <circle cx="1110" cy="80" r="330" fill="url(#pijarKoral)"/>
+  <circle cx="640" cy="640" r="300" fill="url(#pijarTeal)"/>
+  <circle cx="420" cy="20" r="220" fill="url(#pijarKuning)" opacity="0.55"/>
+
+  <!-- Merek -->
+  <g transform="translate(72 46)">
+    <rect width="58" height="58" rx="17" fill="#fff8ec"/>
+    <rect x="0" y="0" width="58" height="58" rx="17" fill="#262363" transform="translate(0 0)" opacity="0"/>
+    <g transform="translate(5 5)">
+      <rect width="48" height="48" rx="14" fill="#262363"/>
+      <path d="M16 31V15" stroke="#f6bd93" stroke-width="5" stroke-linecap="round"/>
+      <path d="M24 31V11" stroke="#f6bd93" stroke-width="5" stroke-linecap="round"/>
+      <path d="M32 31V17" stroke="#f6bd93" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="35" cy="11" r="3.2" fill="#ff6b4a"/>
+    </g>
+    <text x="74" y="28" font-family="Fraunces, Georgia, 'Times New Roman', serif" font-weight="700" font-size="31" fill="#fff8ec">Isyarat</text>
+    <text x="75" y="48" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="12" letter-spacing="2.6" fill="#b9b3e0">BISINDO LURING</text>
+  </g>
+
+  <!-- Teks utama -->
+  <text x="72" y="172" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="16" letter-spacing="3.2" fill="#ff9a7f">STUDIO BELAJAR &amp; LATIH BISINDO</text>
+  <text x="68" y="274" font-family="Fraunces, 'Iowan Old Style', 'Palatino Linotype', Georgia, serif" font-weight="700" font-size="106" letter-spacing="-2" fill="#fff8ec">Isyarat di</text>
+  <text x="68" y="378" font-family="Fraunces, 'Iowan Old Style', 'Palatino Linotype', Georgia, serif" font-style="italic" font-weight="600" font-size="106" letter-spacing="-2" fill="#ff8264">ujung jari.</text>
+  <text x="72" y="430" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#d3cfea">Kenali 26 huruf, eja kata, uji ingatan dengan kuis berjarak,</text>
+  <text x="72" y="460" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#d3cfea">dan latih gerakanmu di depan kamera — semua luring di browser.</text>
+
+  <!-- Chip -->
+  <rect x="72" y="498" width="102" height="38" rx="19" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.2"/>
+    <text x="123" y="523" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" font-size="16" fill="#f4f0ff">26 huruf</text>
+  <rect x="184" y="498" width="102" height="38" rx="19" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.2"/>
+    <text x="235" y="523" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" font-size="16" fill="#f4f0ff">Mode eja</text>
+  <rect x="296" y="498" width="144" height="38" rx="19" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.2"/>
+    <text x="368" y="523" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" font-size="16" fill="#f4f0ff">Kuis berjarak</text>
+  <rect x="450" y="498" width="144" height="38" rx="19" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.2"/>
+    <text x="522" y="523" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" font-size="16" fill="#f4f0ff">Studio Kamera</text>
+
+  <text x="72" y="592" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#a29dcb">Tanpa akun · Tanpa unggah data · Lisensi MIT · v0.1.0</text>
+
+  <!-- Panggung ilustrasi -->
+  <g>
+    <rect x="742" y="58" width="404" height="516" rx="46" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
+    <circle cx="1092" cy="128" r="86" fill="#ff6b4a" opacity="0.34"/>
+    <circle cx="796" cy="512" r="70" fill="#2fb8a0" opacity="0.30"/>
+    <circle cx="1064" cy="520" r="24" fill="#f2c14e" opacity="0.55"/>
+
+    
+  <g transform="rotate(-8 868 246)">
+    <rect x="789" y="147" width="166" height="218" rx="24" fill="#0d0b2b" opacity="0.34"/>
+    <rect x="785" y="137" width="166" height="218" rx="24" fill="#ffe7d9"/>
+    <rect x="785.75" y="137.75" width="164.5" height="216.5" rx="23.25" fill="none" stroke="#262363" stroke-opacity="0.10" stroke-width="1.5"/>
+    <svg x="806" y="149" width="124" height="155" viewBox="0 0 240 300"><g transform="translate(-4.4 -34.6) scale(1.02)">
+    <rect class="t-lengan" x="94" y="208" width="52" height="108" rx="16"/>
+    <rect class="t-palm" x="80" y="114" width="84" height="112" rx="30"/>
+    
+    <polyline class="t-outline" points="92,131 92.5,95.1 93,62" stroke-width="19"/><polyline class="t-kulit" points="92,131 92.5,95.1 93,62" stroke-width="14"/><polyline class="t-outline" points="110,127 110,84.9 110,46" stroke-width="20"/><polyline class="t-kulit" points="110,127 110,84.9 110,46" stroke-width="15"/><polyline class="t-outline" points="127,131 127.5,93 128,58" stroke-width="19"/><polyline class="t-kulit" points="127,131 127.5,93 128,58" stroke-width="14"/><polyline class="t-outline" points="143,140 144.6,111.9 146,86" stroke-width="17"/><polyline class="t-kulit" points="143,140 144.6,111.9 146,86" stroke-width="12"/>
+    
+    <polyline class="t-outline" points="84,184 104,166 137,163" stroke-width="22"/><polyline class="t-kulit" points="84,184 104,166 137,163" stroke-width="17"/>
+    </g></svg>
+    <text x="868" y="337" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="34" fill="#262363">B</text>
+  </g>
+    
+  <g transform="rotate(7 1026 262)">
+    <rect x="947" y="163" width="166" height="218" rx="24" fill="#0d0b2b" opacity="0.34"/>
+    <rect x="943" y="153" width="166" height="218" rx="24" fill="#d6f1ea"/>
+    <rect x="943.75" y="153.75" width="164.5" height="216.5" rx="23.25" fill="none" stroke="#262363" stroke-opacity="0.10" stroke-width="1.5"/>
+    <svg x="968" y="169" width="116" height="145" viewBox="0 0 240 300"><g transform="translate(-4.4 -55) scale(1.02)">
+    <rect class="t-lengan" x="94" y="208" width="52" height="108" rx="16"/>
+    <rect class="t-palm" x="80" y="114" width="84" height="112" rx="30"/>
+    
+    <polyline class="t-outline" points="143,140 147.7,111.9 152,86" stroke-width="17"/><polyline class="t-kulit" points="143,140 147.7,111.9 152,86" stroke-width="12"/>
+    <path class="t-garis" d="M 85 129 Q 92 120 99 129"/><path class="t-garis" d="M 102.5 125 Q 110 116 117.5 125"/><path class="t-garis" d="M 120 129 Q 127 120 134 129"/>
+    <polyline class="t-outline" points="84,184 102,158 136,152" stroke-width="22"/><polyline class="t-kulit" points="84,184 102,158 136,152" stroke-width="17"/>
+    </g></svg>
+    <text x="1026" y="353" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="34" fill="#262363">I</text>
+  </g>
+    
+  <g transform="rotate(2 934 408)">
+    <rect x="847" y="305" width="182" height="226" rx="24" fill="#0d0b2b" opacity="0.34"/>
+    <rect x="843" y="295" width="182" height="226" rx="24" fill="#fffdf8"/>
+    <rect x="843.75" y="295.75" width="180.5" height="224.5" rx="23.25" fill="none" stroke="#262363" stroke-opacity="0.10" stroke-width="1.5"/>
+    <svg x="871" y="305" width="126" height="158" viewBox="0 0 240 300"><g transform="translate(-4.4 -69.3) scale(1.02)">
+    <rect class="t-lengan" x="94" y="208" width="52" height="108" rx="16"/>
+    <rect class="t-palm" x="80" y="114" width="84" height="112" rx="30"/>
+    
+    
+    <path class="t-garis" d="M 85 129 Q 92 120 99 129"/><path class="t-garis" d="M 102.5 125 Q 110 116 117.5 125"/><path class="t-garis" d="M 120 129 Q 127 120 134 129"/><path class="t-garis" d="M 137 138 Q 143 129 149 138"/>
+    <polyline class="t-outline" points="84,186 102,154 138,148" stroke-width="22"/><polyline class="t-kulit" points="84,186 102,154 138,148" stroke-width="17"/>
+    </g></svg>
+    <text x="934" y="503" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="36" fill="#262363">S</text>
+  </g>
+
+    <g transform="translate(760 86)">
+      <rect width="146" height="34" rx="17" fill="#f2c14e"/>
+      <text x="73" y="22" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="14" fill="#352504">26 huruf siap</text>
+    </g>
+  </g>
+</svg>

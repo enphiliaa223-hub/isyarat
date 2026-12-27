@@ -1,0 +1,49 @@
+{
+  "aplikasi": "isyarat",
+  "versi": 1,
+  "dieksporPada": "2026-12-27T03:00:00.000Z",
+  "progres": {
+    "versi": 1,
+    "huruf": {
+      "A": {
+        "kotak": 5,
+        "benar": 5,
+        "salah": 0,
+        "terakhir": 1798339440000,
+        "jatuhTempo": 1798598640000
+      },
+      "B": {
+        "kotak": 3,
+        "benar": 3,
+        "salah": 0,
+        "terakhir": 1798341420000,
+        "jatuhTempo": 1798370220000
+      },
+      "C": {
+        "kotak": 1,
+        "benar": 2,
+        "salah": 1,
+        "terakhir": 1798342260000,
+        "jatuhTempo": 1798342860000
+      },
+      "D": {
+        "kotak": 0,
+        "benar": 0,
+        "salah": 1,
+        "terakhir": 1798342320000,
+        "jatuhTempo": 1798342320000
+      },
+      "E": {
+        "kotak": 2,
+        "benar": 2,
+        "salah": 0,
+        "terakhir": 1798342440000,
+        "jatuhTempo": 1798346040000
+      }
+    }
+  },
+  "templates": {
+    "versi": 1,
+    "sampel": {}
+  }
+}
